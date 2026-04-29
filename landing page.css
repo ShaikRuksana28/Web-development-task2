@@ -1,0 +1,69 @@
+/* 1. Body setup - Basic background and font */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center; /* Motham text center lo ki ostundi */
+}
+
+/* 2. Header - Top bar styling */
+.header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none; /* Underline teeyadaniki */
+    margin: 0 15px;
+}
+
+/* 3. Banner - Main big section */
+.banner {
+    background-color: #007bff;
+    color: white;
+    padding: 80px 20px;
+}
+
+.banner h1 {
+    font-size: 40px;
+}
+
+.main-btn {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: white;
+    color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* 4. Content Boxes - Pakka pakkana ravalante */
+.container {
+    display: flex; /* Idhi okkati gurtupettuko, items side-by-side vasthayi */
+    justify-content: center;
+    padding: 40px;
+    gap: 20px;
+}
+
+.box {
+    background-color: white;
+    padding: 20px;
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* 5. Footer - Bottom line */
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    position: fixed; /* Screen bottom lo fix avvadaniki */
+    bottom: 0;
+    width: 100%;
+}
